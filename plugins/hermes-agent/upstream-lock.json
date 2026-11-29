@@ -1,10 +1,10 @@
 {
   "repository": "NousResearch/hermes-agent",
   "ref": "main",
-  "commit": "5fed674263c2773b0aea85e8ee343d83fb7743c2",
+  "commit": "4b8866474cc77db7ae114af514ef0f7bf4fac236",
   "source_path": "skills/autonomous-ai-agents/hermes-agent",
-  "source_url": "https://github.com/NousResearch/hermes-agent/tree/5fed674263c2773b0aea85e8ee343d83fb7743c2/skills/autonomous-ai-agents/hermes-agent",
-  "content_sha256": "6c1b7a5f0105c8a55cff50caae7cce2f6d254e527a1e694aa52fafbac457f947",
+  "source_url": "https://github.com/NousResearch/hermes-agent/tree/4b8866474cc77db7ae114af514ef0f7bf4fac236/skills/autonomous-ai-agents/hermes-agent",
+  "content_sha256": "8be8b69d03335762c50ac21342b1aa9f2d500170c3c9af52a14094aa4e4396f3",
   "license_sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
   "files": [
     {
@@ -31,9 +31,9 @@
     {
       "path": "references/configuration.md",
       "mode": "100644",
-      "git_blob_sha": "302259fed49e6836ce123f86995f12ae2f7fafc0",
-      "sha256": "5f417d6f1206972c13333fb0e7d9e5467d56478b213a8420d610fa10c0a73be2",
-      "bytes": 5114
+      "git_blob_sha": "5767ca20bb631f520b5774ddd9a337ef697a55f1",
+      "sha256": "8141859aaa4dd12fa0fa4e1647df8e5eb4a86cd5835787de3747e0ba3e6ffbaa",
+      "bytes": 5145
     },
     {
       "path": "references/contributor-guide.md",
@@ -94,9 +94,9 @@
     {
       "path": "references/providers-and-models.md",
       "mode": "100644",
-      "git_blob_sha": "0e75c231ab061ecf95ff9650fdbd089574ab0c75",
-      "sha256": "7eb85c6f7c70685b2684964fd8978e3a3a29b71e2aa5806380736a9a95bce317",
-      "bytes": 3410
+      "git_blob_sha": "9c9808f358613741173e6983302647b2a2619025",
+      "sha256": "6896fdb4101a9868cfb8c24e99b823d26dac308773acecc8dd324c5bd9a4ed43",
+      "bytes": 3510
     },
     {
       "path": "references/security-privacy.md",
@@ -108,9 +108,9 @@
     {
       "path": "references/slash-commands.md",
       "mode": "100644",
-      "git_blob_sha": "d05476e3c52f3eca043891302a37ab9e922bedfa",
-      "sha256": "4876dbd236bddf41e74cbf50ba88efe25d12f5be94310e46da346af9e99f42f0",
-      "bytes": 5394
+      "git_blob_sha": "70817b2e7b7c15023d44c5b85a9f5244a93cda11",
+      "sha256": "185239916d8204385fba7fd74a3b78711664977aca2b9b5dfba4c4a8f259390e",
+      "bytes": 5341
     },
     {
       "path": "references/themes.md",
