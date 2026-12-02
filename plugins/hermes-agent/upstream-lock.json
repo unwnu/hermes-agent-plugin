@@ -1,18 +1,18 @@
 {
   "repository": "NousResearch/hermes-agent",
   "ref": "main",
-  "commit": "4ae91d1a13c8ff7d952bc98c49bfdbf17280f5db",
+  "commit": "25221444d63fb0e256b2a39feb8b081b4cfac582",
   "source_path": "skills/autonomous-ai-agents/hermes-agent",
-  "source_url": "https://github.com/NousResearch/hermes-agent/tree/4ae91d1a13c8ff7d952bc98c49bfdbf17280f5db/skills/autonomous-ai-agents/hermes-agent",
-  "content_sha256": "4caaf6ddd3d479a1c6a34babbdf7f0b2404ef10459547679a5d865f1b3c7c5e1",
+  "source_url": "https://github.com/NousResearch/hermes-agent/tree/25221444d63fb0e256b2a39feb8b081b4cfac582/skills/autonomous-ai-agents/hermes-agent",
+  "content_sha256": "2239be60876c4be23e3574b2ea65fe977f09f0b8d768605b2417fa97f1d3b3d2",
   "license_sha256": "821556e6336796450ab852d375117b48a4887e71d255794fd6318d99982a5ab6",
   "files": [
     {
       "path": "SKILL.md",
       "mode": "100644",
-      "git_blob_sha": "9b9bb8dd96a135cc14544aae0f3b03ffa794f39a",
-      "sha256": "c14f545a0a0dd00cb009408faedad563878d78039a7c7a80369aac847cdfb7f8",
-      "bytes": 15952
+      "git_blob_sha": "0e2d4cbbb1720965074938bd29f2b9650ba203fc",
+      "sha256": "c98de76578ff15c638b3fb792807ec3500823ff71f5f9ff6a64455fb7f9319e4",
+      "bytes": 16935
     },
     {
       "path": "references/background-systems.md",
@@ -31,23 +31,23 @@
     {
       "path": "references/configuration.md",
       "mode": "100644",
-      "git_blob_sha": "5767ca20bb631f520b5774ddd9a337ef697a55f1",
-      "sha256": "8141859aaa4dd12fa0fa4e1647df8e5eb4a86cd5835787de3747e0ba3e6ffbaa",
-      "bytes": 5145
+      "git_blob_sha": "09a8a5d9691e5bc8cec7a2702bde2f155d8452d7",
+      "sha256": "f02b9bdda1216225f8e41c197540205c2931e7aa3aca77580d1adda29b4fd82d",
+      "bytes": 5151
     },
     {
       "path": "references/contributor-guide.md",
       "mode": "100644",
-      "git_blob_sha": "067f22ca83c500ecdb1dbe12de59e32f2065635d",
-      "sha256": "57d8bc73e9026c6c8ed5c078f400d5c372345ec7c94cfee620014363be4ff613",
-      "bytes": 6057
+      "git_blob_sha": "017296d840e5f155c52f98add48d7ea49af3b0f2",
+      "sha256": "6d82ab257b7ceb630f4a8ec60ae892a7a57ff3ef8399500c39eb016fe3aaf04e",
+      "bytes": 6071
     },
     {
       "path": "references/delegate-task-concurrency-diagnosis.md",
       "mode": "100644",
-      "git_blob_sha": "d4f6a61de80a0b8a96119ca08cca8662e3b110c5",
-      "sha256": "407ad23a4c148668578f1ca067b13317e1d4637eaac67c534efc8b587bae9e41",
-      "bytes": 4908
+      "git_blob_sha": "6128f0b9529fe89cfebd51ecae4ba197b586006f",
+      "sha256": "c523c47c97bdd55ba9a5b793a46e461e3d55aaf37ff3eda4d29f9f709190fe84",
+      "bytes": 4814
     },
     {
       "path": "references/desktop-plugins.md",
@@ -59,9 +59,9 @@
     {
       "path": "references/native-mcp.md",
       "mode": "100644",
-      "git_blob_sha": "f79206c58ac15cbc1ed970b728a0ef6fb3657f19",
-      "sha256": "1143ce44e511c13376200a961697c7eb197f0adc9b83bccaa7f24b2d8150f09d",
-      "bytes": 12844
+      "git_blob_sha": "384c218b85b6aaa9899604f03ad4a64a88095e74",
+      "sha256": "b44465a4bb2fc3fd5dd55ee02edc0ad429f576e5cc8618670fcfeb2f7468284b",
+      "bytes": 13019
     },
     {
       "path": "references/petdex.md",
