@@ -1,10 +1,10 @@
 {
   "repository": "NousResearch/hermes-agent",
   "ref": "main",
-  "commit": "1432f26bd6df5474ce36fb3c77acf4555de283c7",
+  "commit": "56b897886c4709c56b915c6e8b3bf90654052fca",
   "source_path": "skills/autonomous-ai-agents/hermes-agent",
-  "source_url": "https://github.com/NousResearch/hermes-agent/tree/1432f26bd6df5474ce36fb3c77acf4555de283c7/skills/autonomous-ai-agents/hermes-agent",
-  "content_sha256": "1ca1e603bd9254c73fc7d01bfa3b440264b56ed31f224be94fb2efef370e31ac",
+  "source_url": "https://github.com/NousResearch/hermes-agent/tree/56b897886c4709c56b915c6e8b3bf90654052fca/skills/autonomous-ai-agents/hermes-agent",
+  "content_sha256": "edfbfad6dc64f0bf8bb557d6d2ce75666c3ca62ed7d8fa90f8f02673493f595b",
   "license_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
   "files": [
     {
@@ -52,9 +52,9 @@
     {
       "path": "references/desktop-plugins.md",
       "mode": "100644",
-      "git_blob_sha": "35d812f591015ae47ea6a369076113d1f1d9f0b6",
-      "sha256": "ba514c61115ef1b7d0f7139bfbc244b5b0b9e64ae701fd6682b072c232a7ef75",
-      "bytes": 17292
+      "git_blob_sha": "30705b6ef3469b6ee6f14cd4a35fa940e3badd6f",
+      "sha256": "f5dfa6f382e6b8c2d37392238a597d78fab85f079f22d2a8602ec2a6f18d933f",
+      "bytes": 17320
     },
     {
       "path": "references/native-mcp.md",
