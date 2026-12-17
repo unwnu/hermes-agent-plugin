@@ -1,18 +1,18 @@
 {
   "repository": "NousResearch/hermes-agent",
   "ref": "main",
-  "commit": "bec02f9c7b0846051d4c1472cbefd3e173e915b6",
+  "commit": "35ee9b9acefe61751292a3fc3383c2a4f710fbce",
   "source_path": "skills/autonomous-ai-agents/hermes-agent",
-  "source_url": "https://github.com/NousResearch/hermes-agent/tree/bec02f9c7b0846051d4c1472cbefd3e173e915b6/skills/autonomous-ai-agents/hermes-agent",
-  "content_sha256": "a14f285254915fbf7cf13fb93f882c32716629ad1d8d36b9c09d489a815708ca",
+  "source_url": "https://github.com/NousResearch/hermes-agent/tree/35ee9b9acefe61751292a3fc3383c2a4f710fbce/skills/autonomous-ai-agents/hermes-agent",
+  "content_sha256": "89ac597c208eb95e626a49069dcc7b369ad49079208dce5f5d6eb60909090a5e",
   "license_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
   "files": [
     {
       "path": "SKILL.md",
       "mode": "100644",
-      "git_blob_sha": "ab0a719e5aa3a3c5967b4c521839d05fd904032e",
-      "sha256": "faa3073c2886cf93210be8728b4c2cdddffb1ebcd7abdd3adb2b1d37ffe81931",
-      "bytes": 17646
+      "git_blob_sha": "2cd4f1c70da8854a987aea89f2c9fb79fc474e26",
+      "sha256": "7a846fdea4ef208c90f9756d2950a14227c2228430b183b76ed011434393e5c4",
+      "bytes": 18275
     },
     {
       "path": "references/background-systems.md",
