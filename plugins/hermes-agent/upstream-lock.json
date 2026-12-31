@@ -1,18 +1,18 @@
 {
   "repository": "NousResearch/hermes-agent",
   "ref": "main",
-  "commit": "1b8559415cba86e7af63a2428cb7c6728dc85760",
+  "commit": "d23e90e7b7e48632a61d6e1072e1bb078774a477",
   "source_path": "skills/autonomous-ai-agents/hermes-agent",
-  "source_url": "https://github.com/NousResearch/hermes-agent/tree/1b8559415cba86e7af63a2428cb7c6728dc85760/skills/autonomous-ai-agents/hermes-agent",
-  "content_sha256": "3c186f870a597321b8023f38a4c9d25af8d96780703c9bab2d438ce4eee74379",
+  "source_url": "https://github.com/NousResearch/hermes-agent/tree/d23e90e7b7e48632a61d6e1072e1bb078774a477/skills/autonomous-ai-agents/hermes-agent",
+  "content_sha256": "d39126203f76bf46be9a1b1abf6547ede7db96045bc474a389ae2d0b4348c154",
   "license_sha256": "15557f5853f3906298ffc1da1b977def39b65bd7f7c63d6cc3d5161ea5c505e3",
   "files": [
     {
       "path": "SKILL.md",
       "mode": "100644",
-      "git_blob_sha": "2cd4f1c70da8854a987aea89f2c9fb79fc474e26",
-      "sha256": "7a846fdea4ef208c90f9756d2950a14227c2228430b183b76ed011434393e5c4",
-      "bytes": 18275
+      "git_blob_sha": "73a52da929b2da9193cbc4b5b4a12faf16945682",
+      "sha256": "f6365e5be541301d7ce860a468e34727fd2858eba077fbb7740bfffc9b7653c2",
+      "bytes": 21472
     },
     {
       "path": "references/background-systems.md",
@@ -31,9 +31,9 @@
     {
       "path": "references/configuration.md",
       "mode": "100644",
-      "git_blob_sha": "4d828b7483a59c29088378719e57c0992fe0e97a",
-      "sha256": "ecef904d4bf13bff11990c366004e68cb48cc14b49a4a340bba9fa9a77f9b9f2",
-      "bytes": 5124
+      "git_blob_sha": "a39ea37a7fcbaab284f3222a01bfbbee8edaab05",
+      "sha256": "2b5e6de10864b3731653d8ea6ecae8af8e89677022514f37c6c3255a5e730daa",
+      "bytes": 5089
     },
     {
       "path": "references/contributor-guide.md",
@@ -52,9 +52,9 @@
     {
       "path": "references/desktop-plugins.md",
       "mode": "100644",
-      "git_blob_sha": "30705b6ef3469b6ee6f14cd4a35fa940e3badd6f",
-      "sha256": "f5dfa6f382e6b8c2d37392238a597d78fab85f079f22d2a8602ec2a6f18d933f",
-      "bytes": 17320
+      "git_blob_sha": "a1ceb2618e64b0b1732d1b1659aff349e855dbcf",
+      "sha256": "7237ae98d4dc45dafd9413915e014c8d5715c9162d471b2679c3f46be79398cc",
+      "bytes": 17425
     },
     {
       "path": "references/native-mcp.md",
@@ -94,9 +94,9 @@
     {
       "path": "references/providers-and-models.md",
       "mode": "100644",
-      "git_blob_sha": "ea9032e80c92f9b1f843d7b04a03aee789bb9eb5",
-      "sha256": "13f7eba8db2af3a1cdf4d4ca90e3d51e24f492ae0ff6831ec7b1a3d130593244",
-      "bytes": 3496
+      "git_blob_sha": "69996a91f124450d676db9603ec9f49928fa06c6",
+      "sha256": "cf96764f29bc6f65bad303d243830b1cbbe3a8f7ab6cdd6a1648d39536126184",
+      "bytes": 3714
     },
     {
       "path": "references/security-privacy.md",
@@ -122,9 +122,9 @@
     {
       "path": "references/troubleshooting.md",
       "mode": "100644",
-      "git_blob_sha": "21aa0d0ebd11e48a10cbf4810c230ecaaeafc027",
-      "sha256": "14218d9990091694cf421f75ae6331de5ed9664bd5c2ae2d258a561c9d444a32",
-      "bytes": 4000
+      "git_blob_sha": "3b548b94f04151c9c85265dae8f140806f561abd",
+      "sha256": "0011fee27e38d8757237667601434e8a2f08a68db17e4d85b2f5b9887388709c",
+      "bytes": 3984
     },
     {
       "path": "references/tui-widgets.md",
